@@ -1,4 +1,5 @@
 # QA Workflow Management
+![Board de gestión QA](./board-screenshot.png)
 
 Documentación de gestión de calidad: plan de pruebas, casos de prueba y plantillas para reporte de bugs.
 
